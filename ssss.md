@@ -1,0 +1,9 @@
+{"errno":2000,
+"errmsg":"\u83b7\u53d6\u6210\u529f",
+"data":{
+"upgrade_point":null,
+"type":"0",
+"apk_url":"https:\/\/www.pgyer.com\/manager\/dashboard\/app\/8ebd94d2520e2cc8c6993b331d03b773",
+"version_code":"1.0",
+"version_mini":"1"
+}}
